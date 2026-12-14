@@ -24,7 +24,7 @@ import type { Doc } from '../types';
 
 type Props = NativeStackScreenProps<RootStackParamList, 'Library'>;
 
-const FORMAT_LABEL: Record<string, string> = { txt: 'TXT', pdf: 'PDF', epub: 'EPUB', html: 'HTML', md: 'MD' };
+const FORMAT_LABEL: Record<string, string> = { txt: 'TXT', pdf: 'PDF', epub: 'EPUB', html: 'HTML', md: 'MD', docx: 'WORD' };
 
 // 붙여넣기 문서 상한 — 가져오기(txt 30MB)보다 훨씬 작게: 입력창이 다루기 버거워지는 크기.
 const PASTE_MAX_CHARS = 2_000_000;
